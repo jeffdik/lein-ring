@@ -9,4 +9,6 @@
                  [org.clojure/data.xml "0.0.8"]
                  [leinjacker "0.4.3"
                   :exclusions [org.clojure/core.unify]]]
-  :eval-in-leiningen true)
+  :eval-in-leiningen true
+  :deploy-repositories [["clojars" {:url "https://repo.clojars.org"
+                                    :sign-releases false}]])
