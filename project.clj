@@ -1,4 +1,4 @@
-(defproject org.clojars.jeffdik/lein-ring-jakarta "0.12.6"
+(defproject org.clojars.jeffdik/lein-ring-jakarta "0.12.7"
   :description "Leiningen Ring plugin"
   :url "https://github.com/weavejester/lein-ring"
   :scm {:name "git"
